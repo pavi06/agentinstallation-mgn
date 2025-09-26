@@ -1,0 +1,4 @@
+serverName,oldIP,newIP,os,region
+pavi-test-01,10.0.1.4,172.31.80.10,windows,ap-southeast-1
+pavi-test-02,10.0.2.4,172.31.85.25,windows,ap-southeast-1
+pavi-test-03,10.0.2.5,172.31.95.200,windows,ap-southeast-1
